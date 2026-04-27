@@ -1,0 +1,88 @@
+``html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Shop - Daraz Clone</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="bg-gray-100">
+
+    <header class="bg-[#f57224] text-white sticky top-0 z-50 shadow-md">
+        <div class="container mx-auto px-4 py-2 flex flex-col md:flex-row items-center gap-4">
+            <div class="text-2xl font-bold italic">MY SHOP</div>
+            <div class="flex-1 w-full relative">
+                <input type="text" placeholder="Search in My Shop" class="w-full py-2 px-4 rounded text-black outline-none">
+                <button class="absolute right-0 top-0 bg-[#eff0f5] text-[#f57224] px-4 py-2 rounded-r hover:bg-gray-200">
+                    <i class="fa fa-search"></i>
+                </button>
+            </div>
+            <div class="flex items-center gap-6">
+                <button class="hover:underline font-semibold">Login</button>
+                <div class="relative">
+                    <i class="fa fa-shopping-cart text-2xl"></i>
+                    <span class="absolute -top-2 -right-2 bg-white text-[#f57224] text-xs font-bold px-1 rounded-full">0</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-4 mt-6">
+        
+        <section class="bg-orange-200 h-48 md:h-64 rounded-lg flex items-center justify-center mb-8 shadow-inner overflow-hidden">
+            <div class="text-center px-4">
+                <h1 class="text-3xl md:text-5xl font-bold text-[#f57224] mb-2">Grand Summer Sale!</h1>
+                <p class="text-lg text-gray-700">Up to 70% off on electronics</p>
+                <button class="mt-4 bg-[#f57224] text-white px-6 py-2 rounded-full font-bold hover:bg-orange-600 transition">Shop Now</button>
+            </div>
+        </section>
+
+        <section class="mb-8">
+            <div class="flex justify-between items-center mb-4">
+                <h2 class="text-2xl font-bold text-gray-800">Flash Sale</h2>
+                <button class="text-[#f57224] font-semibold hover:underline">View All</button>
+            </div>
+            
+            <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-4">
+                <div class="bg-white rounded p-2 hover:shadow-xl transition cursor-pointer">
+                    <div class="bg-gray-200 h-40 rounded mb-2 flex items-center justify-center">
+                        <i class="fa fa-mobile-alt text-4xl text-gray-400"></i>
+                    </div>
+                    <h3 class="text-sm font-semibold truncate">Smartphone Pro Max</h3>
+                    <div class="text-[#f57224] font-bold text-lg">৳ 25,000</div>
+                    <div class="text-xs text-gray-400 line-through">৳ 30,000</div>
+                </div>
+
+                <div class="bg-white rounded p-2 hover:shadow-xl transition cursor-pointer">
+                    <div class="bg-gray-200 h-40 rounded mb-2 flex items-center justify-center">
+                        <i class="fa fa-headphones text-4xl text-gray-400"></i>
+                    </div>
+                    <h3 class="text-sm font-semibold truncate">Wireless Headphones</h3>
+                    <div class="text-[#f57224] font-bold text-lg">৳ 1,500</div>
+                    <div class="text-xs text-gray-400 line-through">৳ 2,500</div>
+                </div>
+
+                <div class="bg-white rounded p-2 hover:shadow-xl transition cursor-pointer">
+                    <div class="bg-gray-200 h-40 rounded mb-2 flex items-center justify-center">
+                        <i class="fa fa-laptop text-4xl text-gray-400"></i>
+                    </div>
+                    <h3 class="text-sm font-semibold truncate">Workstation Laptop</h3>
+                    <div class="text-[#f57224] font-bold text-lg">৳ 65,000</div>
+                    <div class="text-xs text-gray-400 line-through">৳ 80,000</div>
+                </div>
+
+                </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-white border-t mt-12 py-8 text-center text-gray-500 text-sm">
+        <p>&copy; 2026 My Shop. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
+
+```
